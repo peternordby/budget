@@ -349,6 +349,14 @@ html:is([data-style="glass"], [data-style="akvarium"]) :is(.btn-ghost, .icon-btn
   box-shadow: var(--control-shadow);
 }
 
+/* The rule above outranks the shared .is-on, and its 14% tint is lost on
+   the translucent panes anyway, so on is a solid accent fill. */
+html:is([data-style="glass"], [data-style="akvarium"]) :is(.btn, .icon-btn).is-on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-contrast);
+}
+
 /* Enabled only: on a disabled button the glow read as a stray shadow. */
 html:is([data-style="glass"], [data-style="akvarium"]) .btn-primary:not(:disabled) {
   box-shadow:
