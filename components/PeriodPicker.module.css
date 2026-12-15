@@ -41,7 +41,8 @@
 
 /* Some but not all of the year's months are selected — a single month shows
    which year it sits in. Dashed, so it never reads as the solid "on". */
-.mom-year[data-partial="true"] {
+/* .mom-years in front to outrank Glass/Akvarium's transparent control border. */
+.mom-years .mom-year[data-partial="true"] {
   border-style: dashed;
   border-color: var(--accent);
 }

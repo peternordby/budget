@@ -31,6 +31,9 @@ On `<html>` it becomes `data-style` plus inline `--accent` and
   a soft inner glow for depth and no white border; the header is a floating
   bar the page scrolls under (on a phone, the tab bar floats instead). Bars
   and menus are tinted more than panes because nothing is blurred.
+  Anything *on* (`.is-on`: a year chip, the Innsikt tab, an open ⋮) is a
+  solid accent fill with `--accent-contrast` text — the shared 14% tint is
+  lost on a translucent pane, and the glass control rule outranks it anyway.
   **Performance rules, learnt the hard way** — Glass made the app visibly
   sluggish until all of these went: no `backdrop-filter` at all (it is
   recomputed whenever anything moves beneath it), no masked rim layers, no
